@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  min-height: 100vh;
+  font-family: 'Instrument Sans', 'Helvetica Neue', sans-serif;
+}
+
+body {
+  background: linear-gradient(145deg, #dde8f0 0%, #eaf0ea 50%, #ddeee6 100%);
+  background-attachment: fixed;
+  color: #111827;
+}
+
+button {
+  font-family: 'Instrument Sans', 'Helvetica Neue', sans-serif;
+}
+
+button:focus {
+  outline: none;
+}
+
+input[type="file"] {
+  display: none;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.tab-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 7px 16px;
+  border-radius: 7px;
+  color: #6b7280;
+  transition: all 0.15s;
+}
+
+.tab-btn.active {
+  background: #fff;
+  color: #111827;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.tab-btn:not(.active):hover {
+  color: #374151;
+}
+
+.upload-zone {
+  border: 1.5px dashed #d1d5db;
+  border-radius: 18px;
+  text-align: center;
+  cursor: pointer;
+  background: #fff;
+  transition: all 0.15s;
+}
+
+.upload-zone:hover,
+.upload-zone.dragging {
+  border-color: #6366f1;
+  background: #f5f3ff;
+}
+
+.stat-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 18px 20px;
+}
+
+.meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 11px 0;
+  border-bottom: 1px solid #f3f4f6;
+  font-size: 14px;
+}
+
+.meta-row:last-child {
+  border-bottom: none;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease forwards;
+}
