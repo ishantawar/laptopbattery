@@ -251,6 +251,83 @@ function LandingPage({ onFile, dragging, onDragOver, onDragLeave, onDrop }) {
           accept=".html"
           onChange={e => onFile(e.target.files[0])}
         />
+        {/* SEO Content Section */}
+        <div
+          style={{
+            maxWidth: 700,
+            marginTop: 60,
+            textAlign: "left",
+            lineHeight: 1.7,
+          }}
+        >
+          <h2
+            style={{
+              fontSize: 24,
+              fontWeight: 700,
+              marginBottom: 10,
+            }}
+          >
+            How to Check Laptop Battery Health
+          </h2>
+
+          <p
+            style={{
+              color: "#6b7280",
+              marginBottom: 20,
+            }}
+          >
+            You can check your laptop battery health using the built-in Windows
+            battery report tool. BatteryInsight analyzes that report and shows
+            battery health, cycle count, degradation, and replacement prediction
+            instantly.
+          </p>
+
+          <h3
+            style={{
+              fontSize: 18,
+              fontWeight: 600,
+              marginBottom: 10,
+            }}
+          >
+            Steps to Generate a Battery Report
+          </h3>
+
+          <ol
+            style={{
+              color: "#6b7280",
+              paddingLeft: 20,
+            }}
+          >
+            <li>Open Command Prompt in Windows.</li>
+            <li>Run the command <code>powercfg /batteryreport</code>.</li>
+            <li>A file called <b>battery-report.html</b> will be generated.</li>
+            <li>Upload that file here to analyze your battery health.</li>
+          </ol>
+
+          <h3
+            style={{
+              fontSize: 18,
+              fontWeight: 600,
+              marginTop: 25,
+              marginBottom: 10,
+            }}
+          >
+            What This Battery Analyzer Shows
+          </h3>
+
+          <ul
+            style={{
+              color: "#6b7280",
+              paddingLeft: 20,
+            }}
+          >
+            <li>Battery health percentage</li>
+            <li>Design capacity vs full charge capacity</li>
+            <li>Battery cycle count</li>
+            <li>Battery capacity degradation</li>
+            <li>Estimated battery replacement timeline</li>
+          </ul>
+        </div>
       </div>
     </div>
   );
